@@ -1,9 +1,11 @@
 {
   "name": "web-rpa-recorder",
   "version": "1.0.0",
-  "description": "可视化网页操作录制器：录一遍人工操作，得到可编辑的步骤列表与回放脚本，给 AI / RPA 用",
+  "description": "你点一遍，AI 就懂了。录一遍人工网页操作 → 可编辑的步骤事实 + 可回放的确定性脚本，给 AI/RPA 用（单文件 exe）",
   "main": "recorder.js",
-  "bin": { "web-rpa-recorder": "recorder.js" },
+  "bin": {
+    "web-rpa-recorder": "recorder.js"
+  },
   "scripts": {
     "start": "node recorder.js",
     "demo": "node recorder.js --demo",

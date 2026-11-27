@@ -1,14 +1,16 @@
 # Web RPA Recorder
 
-> **让不会写代码的同事，也能把 AI 用好去做 RPA。**
-> 他们不用学提示词、不用懂 DOM，只要**照常操作一遍网页** —— 工具把「刚才到底点了什么」变成
-> AI 能直接读懂的事实，再导出一份能立刻跑起来验证的脚本。
+> ## 你点一遍，AI 就懂了。
+>
+> 不用会写代码，也不用会写提示词 —— 照常操作一遍网页，工具把「刚才到底点了什么」变成 AI 能直接读懂的事实，
+> 再导出一份能立刻跑起来验证的脚本。
 
-**English TL;DR** — Most "AI + RPA" projects die on the handover: business users can only describe
-what they do, and the AI can't see their internal, login-protected app, so it guesses selectors and
-produces scripts that fail. This tool records a human doing the task in a **real Chrome** (already
-logged in), streams each action into an editable step list, and exports `actions.jsonl` / `steps.md` /
-`replay.js` — ground truth an LLM can build on, plus a runnable regression. Ships as a single `.exe`.
+**Record it once. Then AI knows how.** — Most "AI + RPA" projects die on the handover: business users
+can only describe what they do, and the AI can't see their internal, login-protected app, so it guesses
+selectors and produces scripts that fail. This tool records a human doing the task in a **real Chrome**
+(already logged in), streams each action into an editable step list, and exports `actions.jsonl` /
+`steps.md` / `replay.js` — ground truth an LLM can build on, plus a runnable regression.
+Ships as a single `.exe`.
 
 ```
 业务同学：照常操作一遍          工具：翻译成事实                      AI：基于事实写自动化
