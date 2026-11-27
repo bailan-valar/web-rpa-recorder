@@ -81,7 +81,8 @@ profile + 快照双保险，人在前面扫码一次，后面的脚本才有得�
 
 ### 方式 A：直接用 exe（推荐给非开发同学）
 
-从 [Releases](../../releases) 下载 `网页操作录制器.zip`，解压后双击 `Recorder.exe`。
+在 [Releases](https://github.com/bailan-valar/web-rpa-recorder/releases) 下载
+`web-rpa-recorder-1.0.0-win-x64.zip`（33.4 MB），解压后双击 `Recorder.exe`。
 
 > 首次运行 Windows 可能提示「已保护你的电脑」（exe 没有数字签名）→ 点 **更多信息 → 仍要运行**。
 
