@@ -1,0 +1,7 @@
+{"i":0,"kind":"navigate","ts":"2026-11-27T08:33:25.804Z","frameUrl":"http://127.0.0.1:7801/test","isTop":true,"selector":null,"how":"pageshow"}
+{"i":1,"kind":"click","ts":"2026-11-27T08:33:27.465Z","frameUrl":"http://127.0.0.1:7801/test","isTop":true,"selector":"#name","unique":true,"tag":"input","label":"请输入姓名","id":"name"}
+{"i":2,"kind":"key","ts":"2026-11-27T08:33:27.492Z","frameUrl":"http://127.0.0.1:7801/test","isTop":true,"selector":"#name","unique":true,"tag":"input","label":"请输入姓名","id":"name","key":"Tab"}
+{"i":3,"kind":"input","ts":"2026-11-27T08:33:27.493Z","frameUrl":"http://127.0.0.1:7801/test","isTop":true,"selector":"#name","unique":true,"tag":"input","label":"请输入姓名","id":"name","value":"张三"}
+{"i":4,"kind":"select","ts":"2026-11-27T08:33:28.338Z","frameUrl":"http://127.0.0.1:7801/test","isTop":true,"selector":"#city","unique":true,"tag":"select","text":"杭州 宁波 温州","id":"city","value":"宁波"}
+{"i":5,"kind":"click","ts":"2026-11-27T08:33:28.978Z","frameUrl":"http://127.0.0.1:7801/test","isTop":true,"selector":"#agree","unique":true,"tag":"input","id":"agree"}
+{"i":6,"kind":"click","ts":"2026-11-27T08:33:29.616Z","frameUrl":"http://127.0.0.1:7801/test","isTop":true,"selector":"#submit","unique":true,"tag":"button","text":"提交","id":"submit"}

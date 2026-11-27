@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.exe
+*.zip
+
+# 运行时数据（含登录 cookie 与录到的真实内容，绝不能进仓库）
+profile/
+state/
+runs/
+saved/
+.ui-profile/
+
+# 生成物
+ui-html.js
+
+# 杂项
+*.log
+logs/
+.DS_Store
+Thumbs.db
